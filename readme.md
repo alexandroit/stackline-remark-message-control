@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/remark-message-control/)** | **[npm](https://www.npmjs.com/package/@stackline/remark-message-control)** | **[Issues](https://github.com/alexandroit/stackline-remark-message-control/issues)** | **[Repository](https://github.com/alexandroit/stackline-remark-message-control)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/remark-message-control@1.0.2` |
+| Package | `@stackline/remark-message-control@1.0.3` |
 | API target | `remark-message-control@7.1.1` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
